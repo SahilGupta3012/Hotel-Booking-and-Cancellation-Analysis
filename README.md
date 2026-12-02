@@ -32,10 +32,10 @@ What I Did:
 
 Recommendations:
 
-> Add a reminder or reconfirmation step for bookings made 90+ days ahead.
-> Plan a larger cancellation buffer for the City Hotel.
-> Look after repeat guests, who are the most reliable.
-> Ask the data owner about the duplicate rows and the odd non-refundable bookings before making any policy decisions.
+* Add a reminder or reconfirmation step for bookings made 90+ days ahead.
+* Plan a larger cancellation buffer for the City Hotel.
+* Look after repeat guests, who are the most reliable.
+* Ask the data owner about the duplicate rows and the odd non-refundable bookings before making any policy decisions.
 
 Limitations:
 
